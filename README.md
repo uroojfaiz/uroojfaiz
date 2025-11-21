@@ -14,7 +14,7 @@
 
 <p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=uroojfaiz.uroojfaiz" alt="visitor-badge" />
-</p> ## Hi, I'm *Urooj Faiz* 👩‍💻
+</p>  *Hi, I'm *Urooj Faiz* 👩‍💻
 
 I'm a *BS IT* student at *Sindh Madressatul Islam University (SMIU)* and learning *Web Development* at *Saylani*. I build front-end pages and small full-stack projects.
 
@@ -86,7 +86,7 @@ markdown
 ## 📫 Contact
 
 * GitHub: [uroojfaiz](https://github.com/uroojfaiz)
-* Email: your-email@example.com (replace with your email)
+* Email: uroojfaiz@gmail.com
 
 ---
 
